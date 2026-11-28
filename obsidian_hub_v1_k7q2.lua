@@ -36,9 +36,9 @@ local PlayerGui   = LocalPlayer:WaitForChild("PlayerGui")
 -- ► GitHub Raw URL registry. Add / remove entries freely.
 local GitHubModules = {
 	{
-		Name        = "Example Module 1",
-		Description = "Replace with your own raw .lua link",
-		Url         = "https://raw.githubusercontent.com/YourUser/YourRepo/main/Module1.lua",
+		Name        = "Fling script",
+		Description = "Universal",
+		Url         = "https://rawscripts.net/raw/Universal-Script-TOUCH-FLING-30401",
 	},
 	{
 		Name        = "Example Module 2",
