@@ -41,9 +41,9 @@ local GitHubModules = {
 		Url         = "https://rawscripts.net/raw/Universal-Script-TOUCH-FLING-30401",
 	},
 	{
-		Name        = "Example Module 2",
-		Description = "Another raw GitHub script",
-		Url         = "https://raw.githubusercontent.com/YourUser/YourRepo/main/Module2.lua",
+		Name        = "AIMBOT SCRIPT",
+		Description = "FPS GAMES",
+		Url         = "https://scriptblox.com/raw/Universal-Script-Mobile-KEYLESS-aimbot-WORKS-AN-ANY-GAME-126005",
 	},
 	{
 		Name        = "Example Module 3",
